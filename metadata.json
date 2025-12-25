@@ -1,0 +1,7 @@
+{
+  "name": "SketchColor Pro 24",
+  "description": "Transform your drawing sketches into professional artworks using a specific 24-marker palette. Upload a sketch and get a numbered color-by-number guide and AI-colored preview.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
